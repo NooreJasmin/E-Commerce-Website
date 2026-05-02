@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "samsung",
+      "mobileModel": "s24",
+      "img": "https://m.media-amazon.com/images/I/81vxWpPpgNL.jpg"
+    },
+    {
+      "id": "2",
+      "name": "iphone",
+      "mobileModel": "13pro",
+      "img": "https://m.media-amazon.com/images/I/61l9ppRIiqL._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": "3",
+      "name": "redmi",
+      "mobileModel": "note 13",
+      "img": "https://m.media-amazon.com/images/I/61l9ppRIiqL._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": 4,
+      "name": "moto",
+      "mobileModel": "g15",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDpZ-QRERo8UsPCCe9el0K2Qto0FfXW1NF0Q&s"
+    },
+    {
+      "id": 5,
+      "name": "moto",
+      "mobileModel": "g45",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDpZ-QRERo8UsPCCe9el0K2Qto0FfXW1NF0Q&s"
+    }
+  ],
+  "cart": [
+    {
+      "id": "9978"
+    }
+  ]
+}
